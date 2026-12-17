@@ -13,5 +13,6 @@
   "secret_reference": "not-configured-in-synthetic-example",
   "network_access": "LOCAL_ONLY",
   "connected_at": "2026-12-17T00:00:00Z",
-  "status": "CONFIGURED"
+  "status": "CONFIGURED",
+  "schema_version": "0.1.0"
 }

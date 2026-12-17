@@ -49,3 +49,10 @@ Human approval for consequential actions; least-privilege runtime connections; c
 ## Current status
 
 Product architecture proposal. No installable application, signed package, runtime connector, or release is claimed. Each UI feature must be tied to a working interface and tested acceptance criteria before being marked implemented.
+## Machine-readable operator assets
+
+- [Runtime connection schema](schemas/runtime-connection.schema.json).
+- [Operator approval schema](schemas/operator-approval.schema.json).
+- [Runtime connection example](examples/runtime-connection.example.json).
+- [Operator approval example](examples/operator-approval.example.json).
+- [Architecture](docs/ARCHITECTURE.md), [repository descriptor](zerg-repository.json), [agent contract](AGENTS.md), and [LLM index](llms.txt).

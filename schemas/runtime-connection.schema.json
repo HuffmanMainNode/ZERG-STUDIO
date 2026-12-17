@@ -79,5 +79,6 @@
     "capabilities",
     "network_access",
     "status"
-  ]
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-STUDIO/main/schemas/runtime-connection.schema.json"
 }

@@ -70,9 +70,13 @@
     "last_health_check": {
       "type": "string",
       "format": "date-time"
+    },
+    "schema_version": {
+      "const": "0.1.0"
     }
   },
   "required": [
+    "schema_version",
     "connection_id",
     "adapter_id",
     "runtime_kind",

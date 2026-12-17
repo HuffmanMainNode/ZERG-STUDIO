@@ -8,5 +8,6 @@
   "decided_at": "2026-12-17T00:00:00Z",
   "policy_version": "0.1.0",
   "reason": "Synthetic fixture; no real approval granted.",
-  "confirmation_method": "example-only"
+  "confirmation_method": "example-only",
+  "schema_version": "0.1.0"
 }

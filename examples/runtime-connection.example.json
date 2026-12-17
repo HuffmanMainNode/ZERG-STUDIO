@@ -10,7 +10,7 @@
     "tool_call_metadata"
   ],
   "permission_profile_id": "read-only-example",
-  "secret_reference": "",
+  "secret_reference": "not-configured-in-synthetic-example",
   "network_access": "LOCAL_ONLY",
   "connected_at": "2026-12-17T00:00:00Z",
   "status": "CONFIGURED"

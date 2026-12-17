@@ -62,5 +62,6 @@
     "decision",
     "decided_at",
     "policy_version"
-  ]
+  ],
+  "$id": "https://raw.githubusercontent.com/HuffmanMainNode/ZERG-STUDIO/main/schemas/operator-approval.schema.json"
 }
